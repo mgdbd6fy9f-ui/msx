@@ -1,0 +1,9 @@
+{
+  "type": "list",
+  "headline": "Norrsken",
+  "ready": { "action": "link:http://192.168.1.241:8787/" },
+  "template": { "type": "button", "layout": "0,0,6,1" },
+  "items": [
+    { "label": "Öppna Norrsken", "action": "link:http://192.168.1.241:8787/" }
+  ]
+}
